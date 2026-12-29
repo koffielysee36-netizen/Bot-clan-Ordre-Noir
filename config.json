@@ -1,0 +1,20 @@
+{
+  "users": {
+    "2250769364852": {
+      "sudoList": [
+        "2250142647031@s.whatsapp.net",
+        "2250769364852@s.whatsapp.net"
+      ],
+      "tagAudioPath": "database/DigiX.mp3",
+      "antilink": true,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "⚡",
+      "welcome": true,
+      "record": true,
+      "type": true,
+      "publicMode": false
+    }
+  }
+}
